@@ -114,6 +114,7 @@ header.hc .lg .c{opacity:1}header.hc .lg .w{opacity:0}
 .portal .sticky{--cx:74.5vw;--cy:50vh;--rx:30vh;--ry:40vh;background:linear-gradient(155deg,oklch(0.71 0.2 50) 0%,var(--orange) 45%,var(--orange-deep) 100%)}
 .win{position:absolute;inset:0;clip-path:ellipse(var(--rx) var(--ry) at var(--cx) var(--cy))}
 .win img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;will-change:transform}
+#pImg{width:130%;max-width:none;margin-left:-7.4%;object-position:50% 45%}
 .ring{position:absolute;left:calc(var(--cx) - var(--rx));top:calc(var(--cy) - var(--ry));width:calc(var(--rx)*2);height:calc(var(--ry)*2);border:1.5px solid var(--cream);border-radius:50%;pointer-events:none}
 .ring::after{content:"";position:absolute;inset:-1.3rem;border:1px solid oklch(0.97 0.02 85 / .45);border-radius:50%}
 .dim{position:absolute;inset:0;background:var(--ember);opacity:0;pointer-events:none}
@@ -133,6 +134,7 @@ header.hc .lg .c{opacity:1}header.hc .lg .w{opacity:0}
 @keyframes cue{0%{transform:scaleX(0)}60%,100%{transform:scaleX(1)}}
 @media(max-width:860px){
   .portal .sticky{--cx:50vw;--cy:31vh;--rx:min(24vh,42vw);--ry:27vh}
+  #pImg{width:100%;margin-left:0;object-position:63% 50%}
   .copy{top:auto;bottom:6vh;transform:none;width:calc(100% - var(--edge)*2)}
   .copy h1{font-size:clamp(3rem,15.5vw,5.4rem);margin:var(--s2) 0}
   .copy p{font-size:1.05rem}
@@ -223,6 +225,27 @@ header.hc .lg .c{opacity:1}header.hc .lg .w{opacity:0}
 .cta-row p{max-width:34ch;color:var(--mut)}
 @media(max-width:700px){.trio{grid-template-columns:1fr 1fr}.trio .c{display:none}}
 
+/* ================= OTHER SERVICES (ember) ================= */
+.svc{background:var(--ember);padding:var(--pad) var(--edge)}
+.svc h2 b{font-weight:400;color:var(--orange)}
+.svc .lead{margin-top:var(--s3);max-width:42ch;color:var(--soft);font-size:1.18rem}
+.svc-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.4rem,4vw,4rem);margin-top:clamp(2.4rem,7vh,5rem);align-items:start}
+.svc-card .vis{position:relative;aspect-ratio:1;overflow:hidden;box-shadow:var(--lift);background:var(--ember-2)}
+.svc-card .vis{display:grid;place-items:center;padding:clamp(1.2rem,3vw,2.6rem)}
+.svc-card.m .vis{border-radius:999px 999px 1.2rem 1.2rem;background:radial-gradient(circle at 38% 24%,var(--cream),var(--cream-2) 70%)}
+.svc-card.m .vis img{height:100%;width:auto;padding-top:6%}
+.svc-card.o{margin-top:clamp(0rem,6vw,5rem)}
+.svc-card.o .vis{border-radius:1.2rem 1.2rem 999px 999px}
+.svc-card.o .vis{background:radial-gradient(circle at 38% 28%,oklch(0.8 0.17 65),var(--orange) 56%,oklch(0.5 0.19 38));padding-top:clamp(.5rem,2vw,1.5rem)}
+.svc-card.o .vis img{width:86%;height:auto}
+.svc-card h3{margin-top:var(--s3);font-size:var(--h3);line-height:1.04;color:var(--cream)}
+.svc-card p{margin-top:.6rem;max-width:38ch;color:var(--soft)}
+.svc-card ul{list-style:none;margin-top:var(--s2);display:grid;gap:.35rem;color:var(--cream);font-weight:500}
+.svc-card li::before{content:"";display:inline-block;width:.5rem;height:.5rem;margin-right:.7rem;border-radius:50%;background:var(--orange)}
+.svc-card .btn{margin-top:var(--s3);background:var(--orange);color:var(--ember);box-shadow:none}
+.svc-card .btn:hover{background:var(--glow)}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr}.svc-card.o{margin-top:0}.svc-card.m .vis,.svc-card.o .vis{aspect-ratio:4/5}}
+
 /* ================= VISIT (orange) ================= */
 .visit{position:relative;background:linear-gradient(160deg,oklch(0.7 0.2 49),var(--orange) 45%,var(--orange-deep));color:var(--ember);overflow:hidden;padding:var(--pad) var(--edge) 0}
 .visit .grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:4vw;align-items:end}
@@ -269,7 +292,7 @@ footer .legal{display:grid;gap:var(--s1);justify-items:start;text-align:left;fon
 <!-- HERO: the O portal -->
 <section class="pin portal" id="top" data-h="o" data-ch="00|Start">
   <div class="sticky" id="pSticky">
-    <div class="win" aria-hidden="true"><img id="pImg" src="img/fries.jpg" alt="" fetchpriority="high"></div>
+    <div class="win" aria-hidden="true"><img id="pImg" src="img/hero.jpg" alt="" fetchpriority="high"></div>
     <div class="ring" id="ring" aria-hidden="true"></div>
     <div class="dim" id="dim"></div>
     <div class="pline" id="pline" aria-hidden="true">It starts with <b>the fruit.</b></div>
@@ -344,8 +367,30 @@ footer .legal{display:grid;gap:var(--s1);justify-items:start;text-align:left;fon
   <div class="cta-row"><a class="btn" href="https://wa.me/918490936644?text=Hi%20O%20for%20Orange%2C%20could%20you%20share%20the%20full%20menu%3F" target="_blank" rel="noopener">Ask for the full menu</a><p>Same idea on every plate. Message us and we'll send it over.</p></div>
 </section>
 
+<!-- OTHER SERVICES -->
+<section class="svc" id="services" data-h="w" data-ch="06|Other services">
+  <h2>Other <b>services.</b></h2>
+  <p class="lead">Run a café, juice bar, hotel or canteen? We supply what we squeeze with.</p>
+  <div class="svc-grid">
+    <article class="svc-card m">
+      <div class="vis"><img src="brand/machine.svg" alt="Illustration of an automatic commercial orange juicer" width="400" height="500" loading="lazy"></div>
+      <h3>Commercial orange juicing machines</h3>
+      <p>Drop oranges in. It peels, squeezes and filters on its own, then you pour. Stainless steel, easy to clean, built for a busy counter.</p>
+      <ul><li>20 to 25 oranges a minute</li><li>We deliver, install and train your staff</li><li>Service and spares from Surat</li></ul>
+      <a class="btn" href="https://wa.me/918490936644?text=Hi%20O%20for%20Orange%2C%20I%27d%20like%20a%20quote%20for%20the%20orange%20juicing%20machine." target="_blank" rel="noopener">Get a machine quote</a>
+    </article>
+    <article class="svc-card o">
+      <div class="vis"><img src="brand/oranges.svg" alt="Illustration of a crate of Valencia oranges" width="400" height="400" loading="lazy"></div>
+      <h3>Valencia oranges for juicing</h3>
+      <p>The orange we squeeze every day, sorted for juice and sold by the kg. Weekly supply for your counter, delivered fresh.</p>
+      <ul><li>Crates for cafés and juice bars</li><li>Weekly standing orders</li><li>Pairs with our machines</li></ul>
+      <a class="btn" href="https://wa.me/918490936644?text=Hi%20O%20for%20Orange%2C%20I%27d%20like%20to%20order%20Valencia%20oranges%20for%20my%20business." target="_blank" rel="noopener">Order Valencia oranges</a>
+    </article>
+  </div>
+</section>
+
 <!-- VISIT -->
-<section class="visit" id="visit" data-h="o" data-ch="06|Visit us in Surat">
+<section class="visit" id="visit" data-h="o" data-ch="07|Visit us in Surat">
   <div class="grid">
     <div>
       <h2>Visit us <b>in Surat.</b></h2>
