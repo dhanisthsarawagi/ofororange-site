@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fresh Valencia Juice Kit for Cafes | O for Orange</title>
+<meta name="description" content="An automatic orange juicer plus weekly Valencia oranges for cafes and restaurants in Surat, Ahmedabad and Mumbai. See what a fresh juice line earns you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23dc5a17'/%3E%3Cellipse cx='32' cy='36' rx='10' ry='14' fill='none' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a href="/" class="brand" aria-label="O for Orange home"><img src="../brand/logo-color.svg" alt="O for Orange" width="126" height="40"></a>
+    <a class="btn btn-sm" data-wa="Hi, I'd like to know more about the O for Orange juice kit for my cafe." href="#">WhatsApp us</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">For cafes and restaurants · Surat · Ahmedabad · Mumbai</p>
+    <h1>Fresh Valencia juice. A menu line that pays for its own machine.</h1>
+    <p class="lead">An automatic orange juicer, a weekly supply of Valencia oranges and the menu material to sell it. One kit, set up and serviced by us.</p>
+    <div class="cta">
+      <a class="btn" data-wa="Hi, I'd like to book a live juice demo at my cafe." href="#">Book a live demo</a>
+      <a class="btn btn-ghost" href="#calc">See what it could earn</a>
+    </div>
+  </div>
+</section>
+
+<section id="calc" class="calc">
+  <div class="wrap">
+    <h2>What could a juice line earn your cafe?</h2>
+    <p class="sub">Move the numbers to match your cafe. Everything below is a calculation from your inputs, not a promise of sales.</p>
+    <div class="calc-grid">
+      <form class="inputs" onsubmit="return false" novalidate>
+        <label>Glasses sold per day
+          <input id="gpd" inputmode="numeric" type="text" value="20" autocomplete="off">
+        </label>
+        <label>Price per 200 ml glass (₹)
+          <input id="gp" inputmode="numeric" type="text" value="199" autocomplete="off">
+        </label>
+        <fieldset>
+          <legend>Machine plan</legend>
+          <label class="radio"><input type="radio" name="model" value="A" checked> A · Buy outright · ₹75,000</label>
+          <label class="radio"><input type="radio" name="model" value="B"> B · ₹60,000 with 6-month orange commitment</label>
+        </fieldset>
+      </form>
+      <div class="out" aria-live="polite">
+        <p id="warn" class="warn" hidden></p>
+        <dl>
+          <div><dt>Oranges per glass</dt><dd id="o-cost">–</dd></div>
+          <div><dt>Earned per glass</dt><dd id="o-margin">–</dd></div>
+          <div><dt>Orange cost as % of price</dt><dd id="o-pct">–</dd></div>
+          <div><dt>Oranges needed per week</dt><dd id="o-kg">–</dd></div>
+          <div class="big"><dt>Machine pays back in about</dt><dd id="o-pay">–</dd></div>
+        </dl>
+        <p class="fine">Estimate: 0.45 litre of juice per kg of oranges and Valencia at ₹125/kg. We measure real yield with you during the trial.</p>
+      </div>
+    </div>
+    <a id="calc-wa" class="btn" data-wa="Hi, I'd like a juice demo." href="#">Send these numbers on WhatsApp</a>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <h2>Why Valencia</h2>
+    <div class="trio">
+      <article><h3>Made for juicing</h3><p>Valencia has thin skin and a lot of juice, which is why it is the standard juicing orange in the juice industry.</p></article>
+      <article><h3>Stays sweet longer</h3><p>Navel oranges turn bitter once juiced because of a compound called limonin. In Valencia that compound stays in the seeds, so the juice holds its sweetness longer.</p></article>
+      <article><h3>Steady supply</h3><p>Same oranges, same price, all season, through our own cold chain.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="kit">
+  <div class="wrap">
+    <h2>What's in the kit</h2>
+    <ul class="kit-list">
+      <li><strong>Automatic orange juicer</strong>Feeds, squeezes and drains on its own, so one person can run it.</li>
+      <li><strong>Weekly Valencia oranges</strong>Delivered on a schedule you set. Reorder on WhatsApp.</li>
+      <li><strong>Menu card and QR table tent</strong>Ready to print, so the new line sells from day one.</li>
+      <li><strong>Installation, warranty and service</strong>Handled by our own service team.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="plans">
+  <div class="wrap">
+    <h2>Two ways to get it</h2>
+    <div class="duo">
+      <article>
+        <p class="tag">Plan A</p><h3>Buy outright</h3><p class="price">₹75,000</p>
+        <p>The machine is yours. Buy oranges from us at ₹125/kg whenever you like. Price is discussed on a live demo.</p>
+        <a class="btn btn-ghost" data-wa="Hi, I'm interested in Plan A (buy the machine outright)." href="#">Ask about Plan A</a>
+      </article>
+      <article>
+        <p class="tag">Plan B</p><h3>Lower price, steady oranges</h3><p class="price">₹60,000</p>
+        <p>Commit to at least 20 kg of oranges a week for 6 months. If you stop early, the balance becomes due.</p>
+        <a class="btn btn-ghost" data-wa="Hi, I'm interested in Plan B (₹60,000 with a 6-month oranges commitment)." href="#">Ask about Plan B</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="trial">
+  <div class="wrap">
+    <h2>Try it in your cafe for two weeks</h2>
+    <p class="sub">We install a machine, you sell the juice, and you decide with real numbers.</p>
+    <ul class="plain">
+      <li>The machine is on loan for 14 days.</li>
+      <li>Oranges are billed at ₹125/kg.</li>
+      <li>A ₹10,000 deposit is refunded when the machine is returned or when you buy.</li>
+      <li>Return it, or keep it on Plan A or B.</li>
+    </ul>
+    <a class="btn" data-wa="Hi, I'd like the 2-week trial of the juice machine at my cafe." href="#">Ask for the trial</a>
+  </div>
+</section>
+
+<section class="dealers">
+  <div class="wrap">
+    <h2>Kitchen-equipment dealer?</h2>
+    <p class="sub">Add a fresh-juice line your cafe customers already ask about. You earn on every machine and on the oranges they reorder.</p>
+    <a class="btn btn-ghost" data-wa="Hi, I'm a kitchen-equipment dealer and want to know about selling the O for Orange juice kit." href="#">Talk to us about dealing</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="../brand/logo-color.svg" alt="O for Orange" width="101" height="32">
+    <p>O for Orange · Surat · <a href="mailto:info@ofororange.com">info@ofororange.com</a></p>
+  </div>
+</footer>
+
+<a class="sticky" data-wa="Hi, I'd like to know more about the O for Orange juice kit for my cafe." href="#">WhatsApp us</a>
+<script type="module" src="main.js"></script>
+</body>
+</html>
