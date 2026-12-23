@@ -30,4 +30,4 @@ test("zero yield is rejected, not Infinity", () => {
   assert.ok(r.warning);
 });
 test("waLink encodes the message", () =>
-  assert.equal(waLink("hi there"), "https://wa.me/918154002600?text=hi%20there"));
+  assert.equal(waLink("hi there"), "https://wa.me/918490926644?text=hi%20there"));
