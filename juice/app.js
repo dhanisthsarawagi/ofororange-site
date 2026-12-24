@@ -1,7 +1,7 @@
 import { costPerGlass, marginPerGlass, weeklyKg, paybackDays, foodCostPct } from "./calc.js";
 
 // Public list prices (Rs). Model A is quoted at list so there is room to negotiate.
-export const MACHINE_PRICE = { A: 75000, B: 60000 };
+export const MACHINE_PRICE = { A: 85000, B: 70000 };
 export const ORANGE_PRICE_PER_KG = 125;
 
 const BLANK = { cost: null, margin: null, weeklyKg: null, payback: null, foodPct: null, weeklyOrangeSpend: null };

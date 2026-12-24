@@ -4,9 +4,9 @@ import { render } from "./app.js";
 import { waLink } from "./config.js";
 
 test("model A payback at list price", () =>
-  assert.equal(render({ glassesPerDay: 20, glassPrice: 199, model: "A" }).payback, 27));
+  assert.equal(render({ glassesPerDay: 20, glassPrice: 199, model: "A" }).payback, 30));
 test("model B payback", () =>
-  assert.equal(render({ glassesPerDay: 20, glassPrice: 199, model: "B" }).payback, 21));
+  assert.equal(render({ glassesPerDay: 20, glassPrice: 199, model: "B" }).payback, 25));
 test("price below cost warns and has no payback", () => {
   const r = render({ glassesPerDay: 20, glassPrice: 40, model: "A" });
   assert.ok(r.warning && r.warning.length > 0);
