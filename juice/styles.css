@@ -68,3 +68,9 @@ footer{padding:2.5rem 0 6rem;border-top:1px solid var(--cream-2)}
 @media(min-width:48rem){.sticky{display:none}}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.hero-grid{display:grid;gap:2rem;align-items:center}
+.hero-img{margin:0}.hero-img img,.machine figure img{display:block;width:100%;height:auto;border-radius:1.25rem}
+.machine figure{margin:0}
+.machine-grid{display:grid;gap:2rem;align-items:center}
+@media(min-width:56rem){.hero-grid{grid-template-columns:1.1fr .9fr}.machine-grid{grid-template-columns:.8fr 1.2fr}}
