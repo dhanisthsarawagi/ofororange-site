@@ -1,6 +1,6 @@
 // Pricing maths for the O for Orange juice kit. Pure functions, no DOM.
-// shortcut: yield default 0.45 L/kg is an estimate; replace with the measured pilot value.
-const DEFAULTS = { glassMl: 200, yieldLPerKg: 0.45, pricePerKg: 125 };
+// Owner-set yield: 300-400 ml of juice per kg, midpoint 0.35 L/kg. Replace with the measured pilot value.
+const DEFAULTS = { glassMl: 200, yieldLPerKg: 0.35, pricePerKg: 125 };
 
 const round2 = (x) => Math.round(x * 100) / 100;
 const isNum = (x) => typeof x === "number" && Number.isFinite(x);
