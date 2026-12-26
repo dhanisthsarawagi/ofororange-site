@@ -98,7 +98,7 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:12px}
 /* plans */
 .dark{background:var(--ember);color:var(--cream)}
 .dark .eyebrow{color:oklch(0.78 0.14 55)}
-.plans{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.2)}
+.plans{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid rgba(255,255,255,.2)}
 .plan{padding:36px clamp(20px,3vw,40px) 8px 0;display:flex;flex-direction:column;gap:14px}
 .plan+.plan{padding-left:clamp(20px,3vw,40px);border-left:1px solid rgba(255,255,255,.2)}
 .plan .tag{font:600 14px/1 var(--font);letter-spacing:.08em;text-transform:uppercase;color:oklch(0.78 0.14 55)}
