@@ -93,6 +93,17 @@ h2 { letter-spacing: -.015em; }
   #visit .visit-panel { padding: 28px; } #visit .visit__story { font-size: 20px; } }
 </style>
 <style>#visit .btn--secondary { border: 1.5px solid var(--ink); background: transparent; } @media (max-width: 639px) { #visit .btn-row .btn { width: 100%; } }</style>
+<style>
+/* consistent rhythm: content sets each section's height, one padding between all of them */
+@media (min-width: 640px) {
+  main > #visit, main > #menu, footer.closing {
+    height: auto !important; min-height: 0 !important; display: block; padding-block: 112px !important; }
+  main > #visit > .wrap, main > #menu > .wrap, footer.closing > .wrap { height: auto !important; min-height: 0 !important; }
+  main > .hero--place { height: auto !important; min-height: 0 !important; padding-bottom: 112px; }
+  #visit .visit-panel { align-self: stretch; }
+  footer.closing .close__word { margin-block: 48px; }
+}
+</style>
 
 <header class="nav">
   <div class="wrap nav__bar">
