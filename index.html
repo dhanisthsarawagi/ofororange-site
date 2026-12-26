@@ -48,6 +48,52 @@
 <!-- type: place. deal: hero place, nav nav-cards, footer footer-visit, rhythm surface-pairs, buttons solid, mark client logo (dots unused), offer tall-small, place story, moment name (close-word), rooms n/a
      palette: client's own colours (orange shopfront, mascot, orange leather booths on a warm cream ground). moments: photo-chapters in #orange. -->
 
+<style>
+/* polish: larger type, content sized to fill its screen */
+:root[data-type="place"] { --t-body: 19px; --t-lead: 24px; --t-small: 16px; --t-label: 14px; --t-card: 20px;
+  --t-h3: 30px; --t-h2: clamp(40px, 4vw, 72px); --t-h1: clamp(44px, 5.6vw, 92px); }
+body { font-size: var(--t-body); line-height: 1.55; }
+h1 { letter-spacing: -.02em; }
+h2 { letter-spacing: -.015em; }
+:root[data-type="place"] h1 { line-height: 1.02; }
+:root[data-type="place"] h2 { line-height: 1.05; }
+.btn { font-size: 17px; padding: 16px 28px; min-height: 54px; }
+.nav__link { font-size: 16px; }
+
+.hero--place .hero-text { padding-top: 56px; }
+.hero--place .hero__text { display: grid; grid-template-columns: 6fr 6fr; column-gap: 24px; row-gap: 24px; align-items: start; max-width: none; }
+.hero--place h1 { grid-column: 1; grid-row: 1 / span 2; margin: 0; max-width: 11ch; }
+.hero--place .hero__lead { grid-column: 2; margin: 0; font-size: 26px; line-height: 1.4; max-width: 24ch; }
+.hero--place .btn-row { grid-column: 2; margin: 0; }
+
+#visit, #menu { display: grid; align-content: center; }
+#visit h2, #menu h2 { margin-bottom: 40px; }
+#visit .visit-panel { padding: 56px; gap: 32px; }
+#visit .visit__story { font-size: 24px; line-height: 1.5; }
+#visit .visit__address, #visit address { font-size: 22px; line-height: 1.45; }
+#visit .hours dt, #visit .hours dd { font-size: 19px; }
+#visit .pl-photo, #visit .pl-photo img { height: 100%; }
+#visit .pl-photo img { object-fit: cover; width: 100%; }
+#menu .rows__name { font-size: 22px; font-weight: 500; }
+#menu .menu__group .rows > li { padding-block: 22px; min-height: 132px; max-height: 132px; align-content: start; }
+#menu .menu__group .rows > li > p { font-size: 18px; line-height: 1.5; }
+#menu .menu__group > .t-label { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+#menu .menu__more a { font-size: 19px; }
+.footer__address, .closing address { font-size: 28px; }
+.mo-ph__panel h3 { font-size: 30px; }
+.mo-ph__panel p { font-size: 19px; line-height: 1.5; }
+.mo-ph__head p { font-size: 22px; }
+.footer__nav a, .footer__legal { font-size: 17px; }
+.hours { font-size: 19px; }
+</style>
+<style>
+@media (max-width: 1023px) { #menu .menu__group .rows > li { max-height: none; min-height: 0; }
+  .hero--place .hero__text { display: block; } .hero--place h1 { max-width: none; margin-bottom: 20px; }
+  .hero--place .hero__lead { font-size: 22px; max-width: none; margin-bottom: 24px; }
+  #visit .visit-panel { padding: 28px; } #visit .visit__story { font-size: 20px; } }
+</style>
+<style>#visit .btn--secondary { border: 1.5px solid var(--ink); background: transparent; } @media (max-width: 639px) { #visit .btn-row .btn { width: 100%; } }</style>
+
 <header class="nav">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top">Skip to content</a>
