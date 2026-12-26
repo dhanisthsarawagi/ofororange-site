@@ -104,6 +104,19 @@ h2 { letter-spacing: -.015em; }
   footer.closing .close__word { margin-block: 48px; }
 }
 </style>
+<style>
+@media (min-width: 1024px) {
+  #menu .menu__grid { align-items: stretch !important; }
+  #menu .menu__tall, #menu .menu__small { display: flex; }
+  #menu .menu__photo { aspect-ratio: auto !important; height: 100%; width: 100%; }
+  #menu .menu__photo > img { height: 100%; }
+  #visit .visit-cols { grid-template-columns: 1fr 1fr; gap: 32px; padding-top: 28px; border-top: 1px solid rgba(36,26,18,.18); align-items: start; }
+  #visit .visit-panel { gap: 28px; }
+}
+#orange .mo-ph__head h2 { max-width: none; white-space: normal; }
+@media (min-width: 640px) { #orange .mo-ph__head h2 { white-space: nowrap; } }
+</style>
+<style>@media (min-width: 1024px) { #visit .visit-cols { grid-template-columns: 1.25fr 1fr; } #visit .hours dt, #visit .hours dd { white-space: nowrap; } #visit .hours { display: grid; gap: 4px; } }</style>
 
 <header class="nav">
   <div class="wrap nav__bar">
